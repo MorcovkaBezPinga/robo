@@ -1,20 +1,47 @@
-body {
-    width: 1920px;
-        height: 1080px;
-}
-header {
-    width: 1920px;
-        height: 1080px;
-        background: #141024;
-}
 
-
-.logo { 
-    font-family: "Jost", sans-serif;
-        font-weight: 700;
-        font-size: 30px;
-        line-height: 160%;
-        color: #fff;
+.photo {
+    display: none;
+    width: 200px;
+}
+.link {
     text-decoration: none;
-    margin-right: 100px;
+    font-size: 24px;
+    animation: colorShift 3s infinite;
+}
+
+@keyframes colorShift {
+    0% {
+        color: red;
     }
+
+    25% {
+        color: orange;
+    }
+
+    50% {
+        color: blue;
+    }
+
+    75% {
+        color: purple;
+    }
+
+    100% {
+        color: red;
+    }
+}
+
+
+.link:hover+.photo {
+    display: block;
+}
+.text {
+    display: flex;
+        justify-content: center;
+        /* по горизонтали */
+        align-items: center;
+        /* по вертикали */
+        height: 100vh;
+       
+        gap: 50px;
+}
